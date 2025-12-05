@@ -1,0 +1,19 @@
+{
+  "name": "veral",
+  "version": "2.9.9",
+  "main": "veral.js",
+  "scripts": {
+    "start": "node veral.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ethers": "^6.13.2",
+    "bottleneck": "^2.19.5",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
